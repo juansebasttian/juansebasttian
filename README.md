@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi, nice to meet you, my name is Juan Sebastian, I am a coder at the company Riwi 😁.
 
-<!--
-**juansebasttian/juansebasttian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Next system egineer and progranner. 
 
-Here are some ideas to get you started:
+I will help in any way i can
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My favorite hobbies are: 
+
+🎮 Play video games 
+
+📚 Read books 
+
+🎸 play the guitar 
+
+🥅 Playing soccer with my friends
+
+I am an enthusiastic young man who wants to learn and develop 
+his talent for the things I enjoy 😎.
